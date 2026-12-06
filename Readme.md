@@ -1,12 +1,44 @@
+<div align="center">
+
 # Smart Tourist Safety Monitoring & Incident Response System
 
-**SIH25002**
+### SIH25002 · Tourist Safety · Emergency Response
 
-A web-based tourist safety and emergency-response platform designed to improve the **safety, tracking, identification, and emergency response** of tourists, particularly in remote regions of North-East India.
+A web-based platform concept for improving tourist safety through digital identity, location awareness, geofencing, risk detection, and coordinated emergency response.
+
+</div>
 
 ---
 
-## 📌 Overview
+## At a glance
+
+| Area | Capabilities |
+|---|---|
+| Tourist identity | Digital Tourist ID and QR-based verification |
+| Location awareness | GPS tracking and interactive safety maps |
+| Preventive safety | Geofencing and risk-zone alerts |
+| Risk intelligence | Risk scoring using route and incident signals |
+| Emergency response | SOS workflow and authority monitoring |
+| Resilience | Offline-first operation and later synchronization |
+| Trust | Secure data management and credential verification |
+
+## Project overview
+
+This project is designed for tourist safety, particularly in remote regions of North-East India. It combines monitoring and preventive safety features with tools intended to help authorized authorities respond to incidents.
+
+## Key objectives
+
+- Provide registered tourists with a digital identity.
+- Support GPS-based location monitoring.
+- Identify safe, warning, restricted, and high-risk zones.
+- Detect entry into or exit from hazardous geofenced areas.
+- Assess risk using location, route deviation, movement, time in risky zones, and incident information.
+- Provide an SOS mechanism and an authority-facing monitoring experience.
+- Support essential workflows when connectivity is unavailable and synchronize when it returns.
+
+---
+
+## Detailed feature documentation
 
 The **Smart Tourist Safety Monitoring & Incident Response System** is an end-to-end platform that combines:
 
